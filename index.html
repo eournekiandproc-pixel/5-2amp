@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Թեմա 3․ Էլեկտրոնային աղյուսակներ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-content">
+    <div class="tag">5-րդ դասարան · ԹԳՀԳ</div>
+    <h1>ԹԵՄԱ 3․ ԷԼԵԿՏՐՈՆԱՅԻՆ ԱՂՅՈՒՍԱԿՆԵՐ</h1>
+    <p>Սովորի՛ր, փորձի՛ր, հաշվարկի՛ր և դարձի՛ր աղյուսակների վարպետ։</p>
+    <div class="hero-icons">📊　🧮　💻　📈</div>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="student-card">
+    <h2>Սովորողի տվյալներ</h2>
+    <div class="student-fields">
+      <label>
+        Անուն, ազգանուն
+        <input type="text" id="studentName" placeholder="Գրիր անունդ և ազգանունդ">
+      </label>
+      <label>
+        Դասարան
+        <input type="text" id="studentClass" placeholder="Օրինակ՝ 5Ա">
+      </label>
+      <label>
+        Ամսաթիվ
+        <input type="date" id="workDate">
+      </label>
+    </div>
+  </section>
+
+  <section class="info-card">
+    <h2>🎯 Աշխատանքի նպատակը</h2>
+    <p>
+      Կսովորես տվյալները ներկայացնել աղյուսակների միջոցով, ճանաչել
+      էլեկտրոնային աղյուսակի տողերը, սյունակները և բջիջները,
+      մուտքագրել տվյալներ ու բանաձևեր, կատարել պարզ հաշվարկներ
+      և մոդելավորել իրական կյանքի իրավիճակներ։
+    </p>
+    <div class="outcomes">
+      <span>✓ Ստեղծել աղյուսակներ</span>
+      <span>✓ Մուտքագրել տվյալներ</span>
+      <span>✓ Կիրառել բանաձևեր</span>
+      <span>✓ Կատարել հաշվարկներ</span>
+    </div>
+  </section>
+
+  <section class="progress-card">
+    <div class="progress-top">
+      <span>Աշխատանքի ընթացքը</span>
+      <strong id="progressText">0%</strong>
+    </div>
+    <div class="progress-track">
+      <div id="progressBar"></div>
+    </div>
+    <div class="timer">⏱ Մնացած ժամանակը՝ <span id="timer">45:00</span></div>
+  </section>
+
+  <section class="lesson-section">
+    <h2>📚 Մաս 1․ Հիշի՛ր սովորածը</h2>
+
+    <div class="lesson-grid">
+      <article class="lesson-card">
+        <div class="lesson-icon">📋</div>
+        <h3>Տվյալների աղյուսակ</h3>
+        <p>Աղյուսակը տվյալները ներկայացնելու հարմար ձև է։ Այն կազմված է տողերից և սյունակներից։</p>
+      </article>
+
+      <article class="lesson-card">
+        <div class="lesson-icon">🧩</div>
+        <h3>Բջիջ</h3>
+        <p>Տողի և սյունակի հատման տեղը կոչվում է բջիջ։ Յուրաքանչյուր բջիջ ունի իր հասցեն։</p>
+      </article>
+
+      <article class="lesson-card">
+        <div class="lesson-icon">🔢</div>
+        <h3>Բանաձև</h3>
+        <p>Էլեկտրոնային աղյուսակում բանաձևը սկսվում է = նշանով։ Օրինակ՝ =A1+B1։</p>
+      </article>
+
+      <article class="lesson-card">
+        <div class="lesson-icon">⚙️</div>
+        <h3>Ավտոմատ հաշվարկ</h3>
+        <p>Երբ փոխվում են բջիջների տվյալները, բանաձևի արդյունքը կարող է ինքնաբերաբար թարմանալ։</p>
+      </article>
+    </div>
+
+    <div class="example-box">
+      <h3>Օրինակ․ ընտանեկան ծախսերի աղյուսակ</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Ապրանք</th><th>Քանակ</th><th>Գին</th><th>Ընդամենը</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Հաց</td><td>2</td><td>200</td><td>400</td></tr>
+            <tr><td>Կաթ</td><td>1</td><td>450</td><td>450</td></tr>
+            <tr><td>Խնձոր</td><td>3</td><td>300</td><td>900</td></tr>
+          </tbody>
+          <tfoot>
+            <tr><th colspan="3">Ընդամենը</th><th>1750</th></tr>
+          </tfoot>
+        </table>
+      </div>
+      <p class="example-note">Այսպիսի աղյուսակը օգնում է արագ հաշվել ծախսերը և համեմատել տվյալները։</p>
+    </div>
+  </section>
+
+  <section class="quiz-section">
+    <div class="section-heading">
+      <div>
+        <span class="section-label">ՄԱՍ 2</span>
+        <h2>🧠 Ստուգի՛ր գիտելիքներդ</h2>
+      </div>
+      <span class="score-label">10 հարց · 10 միավոր</span>
+    </div>
+
+    <p class="section-description">Յուրաքանչյուր հարցի համար ընտրիր մեկ ճիշտ պատասխան։</p>
+    <div id="quizContainer"></div>
+  </section>
+
+  <section class="practical-section">
+    <div class="section-heading">
+      <div>
+        <span class="section-label">ՄԱՍ 3</span>
+        <h2>💻 Գործնական առաջադրանքներ</h2>
+      </div>
+      <span class="score-label">4 առաջադրանք</span>
+    </div>
+
+    <p class="section-description">
+      Կատարի՛ր առաջադրանքները՝ կիրառելով էլեկտրոնային աղյուսակների մասին գիտելիքներդ։
+    </p>
+
+    <div class="task-card">
+      <h3>Առաջադրանք 1․ Ճանաչի՛ր աղյուսակի կառուցվածքը</h3>
+      <p>Ինչպե՞ս է կոչվում տողի և սյունակի հատման տեղը։</p>
+      <div class="choice-list">
+        <label><input type="radio" name="p1" value="տող"> Տող</label>
+        <label><input type="radio" name="p1" value="բջիջ"> Բջիջ</label>
+        <label><input type="radio" name="p1" value="սյունակ"> Սյունակ</label>
+      </div>
+    </div>
+
+    <div class="task-card">
+      <h3>Առաջադրանք 2․ Գտի՛ր բջջի հասցեն</h3>
+      <p>Եթե բջիջը գտնվում է B սյունակի և 4-րդ տողի հատման տեղում, ո՞րն է դրա հասցեն։</p>
+      <input class="task-input" type="text" id="p2" placeholder="Գրիր բջջի հասցեն, օրինակ՝ A1">
+    </div>
+
+    <div class="task-card">
+      <h3>Առաջադրանք 3․ Հաշվի՛ր բանաձևի արդյունքը</h3>
+      <p>Եթե A1 = 12, իսկ B1 = 8, ապա որքա՞ն կլինի =A1+B1 բանաձևի արդյունքը։</p>
+      <input class="task-input" type="number" id="p3" placeholder="Գրիր պատասխանը">
+    </div>
+
+    <div class="task-card">
+      <h3>Առաջադրանք 4․ Մոդելավորի՛ր գնումները</h3>
+      <p>Աննան գնել է 3 տետր՝ յուրաքանչյուրը 250 դրամով, և 2 գրիչ՝ յուրաքանչյուրը 150 դրամով։ Հաշվի՛ր ընդհանուր գումարը։</p>
+      <div class="calculation-box">
+        <label>Տետրերի արժեքը
+          <input type="number" id="notebooks" placeholder="3 × 250">
+        </label>
+        <label>Գրիչների արժեքը
+          <input type="number" id="pens" placeholder="2 × 150">
+        </label>
+        <label>Ընդհանուր գումարը
+          <input type="number" id="totalCost" placeholder="Ընդհանուր">
+        </label>
+      </div>
+      <p class="hint">Հուշում՝ նախ հաշվի՛ր յուրաքանչյուր տեսակի ապրանքի արժեքը, ապա գումարի՛ր։</p>
+    </div>
+  </section>
+
+  <section class="reflection-section">
+    <h2>🌟 Ինքնագնահատում</h2>
+    <p>Նշի՛ր, թե որքանով ես տիրապետում թեմային։</p>
+    <div class="reflection-list">
+      <label><input type="checkbox" class="reflection"> Կարողանում եմ ստեղծել տվյալների աղյուսակ։</label>
+      <label><input type="checkbox" class="reflection"> Տարբերում եմ տողը, սյունակը և բջիջը։</label>
+      <label><input type="checkbox" class="reflection"> Կարողանում եմ մուտքագրել պարզ բանաձևեր։</label>
+      <label><input type="checkbox" class="reflection"> Կարողանում եմ կատարել պարզ հաշվարկներ։</label>
+    </div>
+    <label class="comment-label">
+      Ի՞նչ սովորեցի այս թեմայից։
+      <textarea id="studentComment" rows="3" placeholder="Գրիր քո կարծիքը..."></textarea>
+    </label>
+  </section>
+
+  <section class="result-section">
+    <h2>🏆 Աշխատանքի արդյունքները</h2>
+    <div class="result-grid">
+      <div class="result-box">
+        <span>Թեստային միավոր</span>
+        <strong id="quizResult">— / 10</strong>
+      </div>
+      <div class="result-box">
+        <span>Գործնական միավոր</span>
+        <strong id="practicalResult">— / 4</strong>
+      </div>
+      <div class="result-box total-result">
+        <span>Ընդհանուր միավոր</span>
+        <strong id="totalResult">— / 14</strong>
+      </div>
+    </div>
+    <p id="resultMessage" class="result-message">Ավարտի՛ր առաջադրանքները և սեղմի՛ր «Ստուգել աշխատանքը» կոճակը։</p>
+    <div id="answerDetails" class="answer-details"></div>
+    <div class="teacher-notes">
+      <p><strong>Ուսուցչի նշումներ՝</strong> __________________________________________</p>
+      <p><strong>Ուսուցչի ստորագրություն՝</strong> _________________________________</p>
+    </div>
+  </section>
+
+  <section class="action-buttons">
+    <button id="checkBtn" class="primary-btn">✓ Ստուգել աշխատանքը</button>
+    <button id="printBtn" class="secondary-btn" disabled>🖨 Տպել աշխատանքը</button>
+    <button id="resetBtn" class="reset-btn">↻ Սկսել նորից</button>
+  </section>
+
+  <footer>
+    <p>ԹԳՀԳ · 5-րդ դասարան · Թեմա 3․ Էլեկտրոնային աղյուսակներ</p>
+    <p>Սովորի՛ր այսօր, կիրառի՛ր վաղը։</p>
+  </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
